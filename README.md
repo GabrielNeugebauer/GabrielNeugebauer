@@ -8,6 +8,7 @@
 
 Hi! I'm Gabriel, a 19-year-old Brazilian developer passionate about technology and about understanding how systems work under the hood. I'm currently studying **Computer Science at UFPel** (Federal University of Pelotas) and I hold a degree as an **IT Technician**.
 
+-  Video Researcher at ViTech.
 - 📱 Building **Android custom ROMs** for 2 years.
 - 🔧 Maintainer of **unofficial LineageOS and crDroid** builds.
 - ⚙️ Experience with **low-level Linux and Android**: kernel, device trees, vendor blobs, AOSP build system.
